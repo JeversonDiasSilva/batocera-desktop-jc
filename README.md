@@ -38,7 +38,7 @@ curl -sL https://github.com/JeversonDiasSilva/batocera-desktop-jc/releases/downl
 - **Ícones Papirus-Dark**
 - Gerenciador de arquivos com as partições **BATOCERA** e **SHARE** (e pendrives/HDs) à esquerda, com ícone de disco
 - Pendrives e HDs **montam na hora** ao plugar — inclusive a **SHARE de outro pendrive/HD com Batocera**, que a v44 ignorava
-- **Som ao conectar e desconectar** pendrive, HD, controle ou teclado USB (sons do Linux Mint, CC-BY-4.0)
+- **Som ao conectar e desconectar** pendrive, HD, controle ou teclado USB (sons do Linux Mint, CC-BY-4.0) — mudo só nos primeiros segundos do boot
 - Janelas com borda, minimizar/maximizar/fechar e **Alt+Tab**
 
 ### Programas
@@ -55,7 +55,8 @@ curl -sL https://github.com/JeversonDiasSilva/batocera-desktop-jc/releases/downl
 > Brave, PeaZip e qBittorrent são baixados **direto do GitHub oficial** de cada projeto, sempre na versão mais recente.
 
 ### Sistema
-- Teclado **pt-BR (ABNT2)**
+- Teclado **Português (Brasil) — ABNT2**, que continua em pt-BR mesmo ao tirar e recolocar o teclado
+- Menu **LAYOUT DO TECLADO** do EmulationStation com os nomes em português ("Português (Brasil)" em vez de "Portuguese (Brazil)")
 - Fuso horário **America/Sao_Paulo** (horário de Brasília)
 
 ---
@@ -108,7 +109,7 @@ xfce/         xfce4-terminal e Mousepad
 fastfetch/    fastfetch e o logo do mascote
 ```
 
-Fora de `/userdata`, só são alterados (e salvos no overlay): `/usr/bin/filemanagerlauncher` (F1), `/etc/openbox/rc.xml`, as traduções pt-BR do terminal/editor e as teclas Print Screen no `triggerhappy` (`/etc/triggerhappy/triggers.d/multimedia_keys.conf`). Os originais ficam em `/userdata/system/.dev/apps/desktop/backup/` e voltam ao desinstalar.
+Fora de `/userdata`, só são alterados (e salvos no overlay): `/usr/bin/filemanagerlauncher` (F1), `/etc/openbox/rc.xml`, as traduções pt-BR do terminal/editor, as teclas Print Screen no `triggerhappy` (`/etc/triggerhappy/triggers.d/multimedia_keys.conf`), a regra do som USB (`/etc/udev/rules.d/99-jcgames-sons-usb.rules`), o teclado pt-BR do X (`/etc/X11/xorg.conf.d/00-jcgames-teclado-br.conf`) e os nomes do menu de teclado (`/usr/bin/batocera-keyboard`). Os originais ficam em `/userdata/system/.dev/apps/desktop/backup/` e voltam ao desinstalar; os arquivos novos são apagados.
 
 **Não mexe** em jogos, ROMs, saves, configurações do EmulationStation nem em dados pessoais.
 
