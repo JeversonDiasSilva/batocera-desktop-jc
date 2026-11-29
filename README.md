@@ -37,6 +37,8 @@ curl -sL https://github.com/JeversonDiasSilva/batocera-desktop-jc/releases/downl
 - **Tema escuro** (Adwaita Dark) nas janelas e barras de título
 - **Ícones Papirus-Dark**
 - Gerenciador de arquivos com as partições **BATOCERA** e **SHARE** (e pendrives/HDs) à esquerda, com ícone de disco
+- Pendrives e HDs **montam na hora** ao plugar — inclusive a **SHARE de outro pendrive/HD com Batocera**, que a v44 ignorava
+- **Som ao conectar e desconectar** pendrive, HD, controle ou teclado USB (sons do Linux Mint, CC-BY-4.0)
 - Janelas com borda, minimizar/maximizar/fechar e **Alt+Tab**
 
 ### Programas
