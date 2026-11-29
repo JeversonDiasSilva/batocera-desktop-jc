@@ -44,7 +44,7 @@ curl -sL https://github.com/JeversonDiasSilva/batocera-desktop-jc/releases/downl
 |---|---|
 | **Brave** / **Brave Tor** | Navegador nativo (versão oficial mais recente) + janela privada pela rede Tor |
 | **PeaZip** | Compactador (zip, 7z, rar, tar…) — pt-BR, tema escuro |
-| **qBittorrent** | Cliente torrent — pt-BR, tema escuro, downloads em `/userdata/downloads` |
+| **qBittorrent** | Cliente torrent — pt-BR, tema escuro, downloads em `/userdata/system/Downloads` |
 | **xfce4-terminal** | Terminal padrão |
 | **Mousepad** | Editor de texto padrão |
 | **mpv** | Abre imagens, vídeos e músicas em **tela cheia** |
