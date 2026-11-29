@@ -32,7 +32,7 @@ curl -sL https://github.com/JeversonDiasSilva/batocera-desktop-jc/releases/downl
 - Papel de parede **JC GAMES**
 - **Barra escura com ocultar automático** (encoste o mouse na borda de baixo)
   - Botão **BATOCERA.LINUX** com menu de aplicativos
-  - Atalhos: **Brave**, **Brave Tor**, **Terminal**, **Print**, **Rec**
+  - Atalhos: **Brave**, **Brave Tor**, **PeaZip**, **qBittorrent**, **Terminal**, **Print**, **Rec**
   - Lista de janelas abertas, indicador **● REC** e relógio
 - **Tema escuro** (Adwaita Dark) nas janelas e barras de título
 - **Ícones Papirus-Dark**
@@ -53,9 +53,12 @@ curl -sL https://github.com/JeversonDiasSilva/batocera-desktop-jc/releases/downl
 | **fastfetch** | Informações do sistema com o mascote JC |
 
 > Brave, PeaZip e qBittorrent são baixados **direto do GitHub oficial** de cada projeto, sempre na versão mais recente.
+> A `libcups.so.2` que o Brave precisa (não vem na v44) vai junto, do Debian 13, em `brave/lib`.
 
 ### Sistema
+- Sistema e EmulationStation em **Português (Brasil) — pt_BR** (só troca se estiver em outro idioma; vale depois de reiniciar)
 - Teclado **Português (Brasil) — ABNT2**, que continua em pt-BR mesmo ao tirar e recolocar o teclado
+- **Teclado numérico (Num Lock) sempre ligado** — no boot e ao conectar um teclado depois (serviço `jcgames_numlock`; para desligar: `batocera-services disable jcgames_numlock`)
 - Menu **LAYOUT DO TECLADO** do EmulationStation com os nomes em português ("Português (Brasil)" em vez de "Portuguese (Brazil)")
 - Fuso horário **America/Sao_Paulo** (horário de Brasília)
 
@@ -102,7 +105,7 @@ Tudo fica em `/userdata/system/.dev/apps/`:
 
 ```
 desktop/      modo desktop, barra, menu, temas, ícones, print/rec
-brave/        Brave (browser/ e profile/)
+brave/        Brave (browser/, lib/ com a libcups e profile/)
 peazip/       PeaZip
 qbittorrent/  qBittorrent (app/, profile/, tema/)
 xfce/         xfce4-terminal e Mousepad
